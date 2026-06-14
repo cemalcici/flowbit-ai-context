@@ -1,14 +1,17 @@
 # Flowbit
 
-## Overview
+## Product Vision
 
-Flowbit is a personal Kanban board application for individuals who want to learn
-Kanban methodology and build their own workflow system. Unlike conventional task
-managers, Flowbit treats the act of setting up a board as an act of self-definition:
-every column a user creates, every card type they name, and every policy they write
-is a step toward articulating their personal working philosophy. The application
-implements Kanban's first core practice — visualising work — as its foundational
-layer, with subsequent practices introduced incrementally in later versions.
+Flowbit is a personal Kanban system for individuals who want to learn and apply all
+six Kanban practices in a way that fits their own life and work. The product is
+delivered incrementally, feature by feature, but its long-term product vision spans
+the full six-practice model rather than only the first practice.
+
+Unlike conventional task managers, Flowbit treats the act of setting up a board as
+an act of self-definition: every column a user creates, every card type they name,
+and every policy they write is a step toward articulating their personal working
+philosophy. The application implements Kanban's core practices progressively,
+building from a strong visualisation foundation toward full practice coverage.
 
 Target user: an individual who is learning Kanban methodology and wants to organise
 their personal and professional life within a single, self-defined system.
@@ -114,37 +117,47 @@ their personal and professional life within a single, self-defined system.
 - Templates can be applied to any new or existing card.
 - Templates are listed and can be renamed or deleted.
 
-## Scope
+## Practice Coverage Overview
 
-### In Scope
+- **Practice 1 — Visualise the workflow:** primarily served by board, column, card,
+  tag, and notes features.
+- **Practice 2 — Limit work in progress:** currently introduced through WIP visibility
+  and user-authored WIP limits; stricter enforcement can arrive in later specs.
+- **Practice 3 — Manage flow:** introduced incrementally through flow-related data
+  foundations now, with dedicated analysis features scheduled later.
+- **Practice 4 — Make process policies explicit:** served by board policies, column
+  transition policies, card-level DoD, and DoD templates.
+- **Practice 5 — Implement feedback loops:** planned as a later feature wave with
+  review/retrospective capabilities.
+- **Practice 6 — Improve collaboratively, evolve experimentally:** supported by
+  editable board/policy structures now and expanded later through self-evaluation
+  and system-evolution features.
 
-- Single-user, single-board application (one board per user, no multi-board
-  switching in this version).
-- Email/password authentication with session persistence; self-hostable deployment.
-- Full implementation of Kanban Practice 1: visualising work (board, columns,
-  cards, card types, WIP counter display).
-- Hierarchical tag system (two levels) with inline creation, autocomplete,
-  AND-logic board filter, and automatic cleanup of unused tags.
-- Rich-text card notes with a board-wide aggregated and searchable Notes view.
-- Board, column, and card-level meta information authored by the user.
-- DoD checklist with two-level depth and template system.
-- Drag-and-drop card movement between columns.
-- Server-side data persistence tied to the authenticated user.
+## Product Vision Scope
 
-### Out of Scope
+- All six Kanban practices are part of the product vision.
+- Delivery remains feature-first and spec-by-spec.
+- Each practice is realised progressively across one or more feature specs.
+- Future practice details are described at a high level in context docs and
+  made concrete in feature specs.
 
-- Multiple boards per user.
-- Kanban Practices 2–6 (WIP limit enforcement, flow metrics, analytics,
-  retrospective screens, self-evaluation dashboards) — these are separate
-  feature specs to be implemented in subsequent iterations.
-- Collaboration or multi-user features.
-- Calendar integration or external service connections.
-- Mobile-specific layout (desktop-first for this version; PWA and mobile
-  layout are planned for a future iteration).
-- Push notifications and reminders (planned for a future iteration).
-- OAuth or third-party sign-in providers.
-- Custom tag filter logic beyond AND (custom saved filters are planned for
-  a future iteration).
+## Current Release Scope
+
+- Authentication
+- Single-board setup and management
+- Columns, cards, tags, DoD templates, and notes
+- Foundations for later practice coverage where already described in approved specs
+
+## Not in Current Release
+
+- Dedicated flow analytics screens
+- Weekly review / retrospective interfaces
+- Self-evaluation dashboards
+
+## Out of Product Scope
+
+- Multi-user collaboration in this version line
+- External calendar/service integrations unless added by later product decisions
 
 ## Success Criteria
 
