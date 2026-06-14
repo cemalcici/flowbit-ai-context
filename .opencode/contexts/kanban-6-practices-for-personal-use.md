@@ -10,6 +10,13 @@ When implementing any feature, refer to this document to verify that the
 implementation serves the intended practice and does not contradict its
 personal-use interpretation.
 
+**Timeline labels used in this document:**
+
+- **Foundational now** — the practice is directly served by the current feature set.
+- **Supported by current specs** — some aspects are implemented; others await later phases.
+- **Progressively realized** — the data or structural foundation exists now; full capability unfolds in future specs.
+- **Planned for a later phase** — not yet started; scheduled for a future feature wave.
+
 ---
 
 ## Practice 1 — Visualise the workflow
@@ -22,13 +29,17 @@ No task, responsibility, or idea should be stored mentally — it belongs
 on the board. Every column is not a generic status label but a real step
 in the user's personal workflow, defined by the user in their own words.
 Creating a column is not a technical action; it is the user answering the
-question: "What does this stage of work mean to me?"
+question: "What does this stage of work mean to me?" The board setup
+process — naming columns, writing purpose descriptions, defining card
+types — is deliberately designed as an act of self-definition, not just
+configuration.
 
-**In Flowbit — this version:** Fully covered. Board, column, and card
-management is the direct implementation of this practice. The board
-setup process — naming columns, writing purpose descriptions, defining
-card types — is deliberately designed as an act of self-definition, not
-just configuration.
+**In Flowbit:** Foundational now. Board, column, card, tag, and note
+features provide the direct implementation of this practice, making the
+user's personal workflow fully visible and externally stored.
+
+**Related specs:** feature-02-board, feature-03-columns, feature-04-cards,
+feature-05-tags, feature-07-notes
 
 ---
 
@@ -44,11 +55,15 @@ a column, they are documenting how much parallel work they believe they
 can handle without losing focus. The limit is written alongside the
 reason for it in the column's meta information.
 
-**In Flowbit — this version:** The WIP counter (current / limit) is
-displayed visually on each column header with three states: within limit,
-at limit, over limit. The visual indicator is present but enforcement is
-not automatic — the user decides whether to honour the limit. Automatic
-enforcement is planned for a future version.
+**In Flowbit:** Supported by current specs. The WIP counter
+(current / limit) is displayed visually on each column header with three
+states: within limit, at limit, and over limit. The visual indicator
+provides awareness, but automatic enforcement is planned for a later phase
+as part of deeper flow-discipline capabilities.
+
+**Related specs:** feature-03-columns (WIP counter display). Future
+WIP enforcement and deeper flow-discipline capabilities belong to later
+specs.
 
 ---
 
@@ -63,10 +78,14 @@ get stuck, how long tasks actually take versus how long they were expected
 to take, and what patterns emerge over time. This practice transforms
 anecdotal self-knowledge into observable data.
 
-**In Flowbit — this version:** Card timestamps (when a card enters and
-leaves each column) are recorded to support future flow analysis. No
-analytics screen exists in this version. Cycle time and lead time
-visualisation are planned for a future version.
+**In Flowbit:** Progressively realized. Card timestamps (when a card
+enters and leaves each column) are recorded as the data foundation for
+future flow analysis. The raw data exists now; dedicated analytics
+screens for cycle time and lead time visualisation are planned for a later
+phase.
+
+**Related specs:** feature-04-cards (timestamps as flow data
+foundation). Dedicated flow-analysis specs are planned for a later phase.
 
 ---
 
@@ -82,14 +101,17 @@ What must be true before I start something? Writing these answers down
 forces precision and prevents the gradual lowering of personal standards
 that happens when rules live only in one's head.
 
-**In Flowbit — this version:** Fully covered. Three layers of explicit
+**In Flowbit:** Supported by current specs. Three layers of explicit
 policy exist: (1) each column has a user-authored transition policy
 defining what must be true before a card enters it; (2) each card has a
 Definition of Done checklist that the user writes before starting work;
-(3) card types (Expedite, Fixed-date, Standard, Intangible) are defined
+(3) card types (Expedite, Fixed-date, Standard, and Intangible) are defined
 by the user in their own words in the board's meta information. These
-three layers together are Flowbit's primary implementation of this
+three layers together constitute Flowbit's implementation of this
 practice.
+
+**Related specs:** feature-02-board, feature-03-columns, feature-04-cards,
+feature-06-dod-templates
 
 ---
 
@@ -105,8 +127,10 @@ stuck, what sat in the Blocked column — is the feedback loop. The goal
 is not to produce a report but to ask: "Is this system working for me,
 and what would make it better?"
 
-**In Flowbit — this version:** Not present. A weekly review screen with
-a structured retrospective template is planned for a future version.
+**In Flowbit:** Planned for a later phase as part of the feedback-loop
+feature wave.
+
+**Related specs:** later review / retrospective specs
 
 ---
 
@@ -124,8 +148,11 @@ self-knowledge deepens. Every update to a column policy, every revised
 card type definition, and every adjusted WIP limit is an act of
 collaborative improvement with one's past self.
 
-**In Flowbit — this version:** Partially covered. The board meta
-information, column purpose descriptions, and policy fields are the
-foundation of this practice — they create the conditions for the user to
-revisit and refine their system over time. A dedicated self-evaluation
-dashboard and historical comparison view are planned for a future version.
+**In Flowbit:** Supported by current specs. The board meta information,
+column purpose descriptions, and policy fields create the conditions for
+the user to revisit and refine their system over time. A dedicated
+self-evaluation dashboard and historical comparison view are planned for
+a later phase as the system evolves.
+
+**Related specs:** feature-02-board, feature-06-dod-templates, plus later
+self-evaluation / system-evolution specs
