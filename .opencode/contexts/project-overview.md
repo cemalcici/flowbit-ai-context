@@ -156,7 +156,7 @@ their personal and professional life within a single, self-defined system.
 
 ## Out of Product Scope
 
-- Multi-user collaboration in this version line
+- Multi-user collaboration
 - External calendar/service integrations unless added by later product decisions
 
 ## Success Criteria

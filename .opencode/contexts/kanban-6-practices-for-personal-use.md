@@ -84,8 +84,10 @@ future flow analysis. The raw data exists now; dedicated analytics
 screens for cycle time and lead time visualisation are planned for a later
 phase.
 
-**Related specs:** feature-04-cards (timestamps as flow data
-foundation). Dedicated flow-analysis specs are planned for a later phase.
+**Related specs:** feature-04-cards (timestamped card movement as the
+flow-data foundation), feature-07-notes (searchable task-linked notes as
+supporting context for later flow understanding). Dedicated flow-analysis
+specs are planned for a later phase.
 
 ---
 
@@ -154,5 +156,9 @@ the user to revisit and refine their system over time. A dedicated
 self-evaluation dashboard and historical comparison view are planned for
 a later phase as the system evolves.
 
-**Related specs:** feature-02-board, feature-06-dod-templates, plus later
-self-evaluation / system-evolution specs
+**Related specs:** feature-02-board (board meta and policy fields as
+self-evaluation substrate), feature-04-cards (editable card metadata and
+DoD structures as part of the evolving system surface),
+feature-06-dod-templates (reusable DoD patterns as evolutionary building
+blocks). Later self-evaluation and system-evolution specs complete this
+practice.

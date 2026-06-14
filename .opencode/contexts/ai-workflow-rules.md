@@ -4,8 +4,9 @@
 
 Build this project incrementally using a spec-driven workflow. The context
 files (`project-overview.md`, `architecture.md`, `ui-context.md`,
-`code-standards.md`, `kanban-6-practices-for-personal-use.md`) define
-product vision, system boundaries, standards, and roadmap structure.
+`code-standards.md`, `ai-workflow-rules.md`, `kanban-6-practices-for-personal-use.md`,
+`progress-tracker.md`) define product vision, system boundaries,
+standards, roadmap structure, and current implementation state.
 Feature specs (`feature-*.md`) define the behaviour and acceptance
 criteria of one execution unit at a time. Always implement against these
 specs — do not infer or invent behaviour that is not explicitly defined
@@ -66,9 +67,10 @@ Do not modify the following unless explicitly instructed:
   migration file after it has been applied.
 - All files in `public/` unless the task explicitly involves static assets.
 - All context files (`project-overview.md`, `architecture.md`,
-  `ui-context.md`, `code-standards.md`, `ai-workflow-rules.md`) — these
-  are updated only when a deliberate architectural or product decision is
-  made, not as a side effect of implementation.
+  `ui-context.md`, `code-standards.md`, `ai-workflow-rules.md`,
+  `kanban-6-practices-for-personal-use.md`, `progress-tracker.md`) —
+  these are updated only when a deliberate architectural or product
+  decision is made, not as a side effect of implementation.
 
 ## Next.js Structure Rules
 

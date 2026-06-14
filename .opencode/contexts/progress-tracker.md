@@ -14,7 +14,7 @@ Phase 1 — Core system foundation
 
 - **Phase 1 — Core system foundation**
   - Focus: enabling access and core board behavior
-  - Practices advanced: foundational support for P1, P4, and later P2/P3/P6 work. Practice 5 (feedback loops) is not addressed in this phase; it belongs to Phase 3.
+  - Practices advanced: P1 is foundational in Phase 1; P4 is directly advanced in Phase 1; P2 has WIP visibility in Phase 1 with enforcement later; P3 has data foundations in Phase 1 with analysis later; P6 has editable structures in Phase 1 with self-evaluation later; P5 belongs to Phase 3.
   - Specs:
     1. `specs/feature-01-auth.md`
     2. `specs/feature-02-board.md`
