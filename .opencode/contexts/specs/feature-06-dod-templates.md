@@ -1,5 +1,28 @@
 # Feature 06 — DoD Templates
 
+## Status
+
+Ready
+
+## Purpose
+
+Reuse personal definitions of done across similar tasks.
+
+## Serves Practices
+
+Practice 4, Practice 6.
+
+## Dependencies
+
+Feature 04 — Cards.
+
+## Non-Goals
+
+- Template sharing between users.
+- Template versioning or history.
+- Default templates applied automatically on card creation.
+- Template categories or folders.
+
 ## Context
 
 Definition of Done templates allow the user to save a reusable checklist
@@ -29,13 +52,6 @@ authenticated user's board.
 - Template management screen: list, rename, edit, and delete templates.
 - Applying a template replaces the card's current DoD (with confirmation
   if the card already has DoD items).
-
-### Out of scope
-
-- Template sharing between users.
-- Template versioning or history.
-- Default templates applied automatically on card creation.
-- Template categories or folders.
 
 ## Data Model
 

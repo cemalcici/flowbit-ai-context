@@ -1,5 +1,29 @@
 # Feature 07 — Notes
 
+## Status
+
+Ready
+
+## Purpose
+
+Keep task-linked notes and searchable knowledge inside the same system.
+
+## Serves Practices
+
+Practice 1; foundational support for later flow understanding.
+
+## Dependencies
+
+Feature 04 — Cards.
+
+## Non-Goals
+
+- Note versioning or history.
+- Note export.
+- Searching card titles or metadata from the Notes view.
+- Collaborative editing.
+- Note-level tags or categories.
+
 ## Context
 
 Each card in Flowbit can carry a rich-text note — a space for the user
@@ -39,14 +63,6 @@ layer defined in `architecture.md`.
   button to open the editor.
 - Full-text search across note content (not card titles or metadata).
 - Keyword match highlights in search results.
-
-### Out of scope
-
-- Note versioning or history.
-- Note export.
-- Searching card titles or metadata from the Notes view.
-- Collaborative editing.
-- Note-level tags or categories.
 
 ## Data Model
 

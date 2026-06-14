@@ -1,5 +1,28 @@
 # Feature 02 — Board
 
+## Status
+
+Ready
+
+## Purpose
+
+Create the user's single board and board-level definitions.
+
+## Serves Practices
+
+Practice 1, Practice 4, Practice 6.
+
+## Dependencies
+
+Feature 01 — Auth.
+
+## Non-Goals
+
+- Multiple boards per user.
+- Board deletion.
+- Board duplication or templates beyond the onboarding defaults.
+- Sharing or exporting the board.
+
 ## Context
 
 This feature implements the primary surface of Flowbit and is the direct expression of Kanban Practice 1 (Visualise the workflow). The board is not just a container for tasks — it is the user's personal workflow system. Setting it up is an act of self-definition.
@@ -17,13 +40,6 @@ This feature depends on Feature 01 (Auth). The board belongs to the authenticate
 - Board meta panel: editable after creation from the board view.
 - Board-level policy notes: free-text field for the user's own rules.
 - Persistent board: the board is loaded on every subsequent sign-in.
-
-### Out of scope
-
-- Multiple boards per user.
-- Board deletion.
-- Board duplication or templates beyond the onboarding defaults.
-- Sharing or exporting the board.
 
 ## Data Model
 

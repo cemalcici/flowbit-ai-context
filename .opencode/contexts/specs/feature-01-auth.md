@@ -1,5 +1,30 @@
 # Feature 01 — Auth
 
+## Status
+
+Active
+
+## Purpose
+
+Establish account access, session persistence, and route protection for all later features.
+
+## Serves Practices
+
+Enabling capability; no direct Kanban practice implementation.
+
+## Dependencies
+
+None.
+
+## Non-Goals
+
+- OAuth or third-party sign-in providers.
+- Email verification.
+- Password reset or forgot-password flow.
+- Two-factor authentication.
+- Account deletion.
+- Multiple accounts per instance.
+
 ## Context
 
 This is the foundational feature. No other feature can be built or accessed without a verified user session. Flowbit is self-hosted and single-user per account — there are no teams, organisations, or shared resources. Authentication is intentionally minimal: email and password only, no OAuth providers.
@@ -18,15 +43,6 @@ This feature does not implement Kanban Practice 1 directly but is the prerequisi
 - After registration, the user is redirected to the board setup flow (handled in Feature 02 — Board).
 - After sign-in, the user is redirected to their board.
 - Protected routes: all routes except `/login` and `/register` require an active session. Unauthenticated requests are redirected to `/login`.
-
-### Out of scope
-
-- OAuth or third-party sign-in providers.
-- Email verification.
-- Password reset or forgot-password flow.
-- Two-factor authentication.
-- Account deletion.
-- Multiple accounts per instance.
 
 ## Data Model
 

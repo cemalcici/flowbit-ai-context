@@ -1,5 +1,30 @@
 # Feature 04 — Cards
 
+## Status
+
+Ready
+
+## Purpose
+
+Represent and move work items with DoD and card metadata.
+
+## Serves Practices
+
+Practice 1, Practice 4; foundational support for Practice 3 and Practice 6.
+
+## Dependencies
+
+Feature 03 — Columns.
+
+## Non-Goals
+
+- DoD templates (Feature 06).
+- Tags (Feature 05).
+- Card notes rich-text editor (Feature 07).
+- Card archiving.
+- Card duplication.
+- Card activity log or history.
+
 ## Context
 
 Cards are the atomic unit of work in Flowbit. A card represents a single
@@ -29,15 +54,6 @@ which belongs to a board, scoped to the authenticated user.
 - DoD checklist: two-level depth (items and sub-items).
 - Drag-and-drop card movement between columns and within a column.
 - Optimistic updates for drag-and-drop.
-
-### Out of scope
-
-- DoD templates (Feature 06).
-- Tags (Feature 05).
-- Card notes rich-text editor (Feature 07).
-- Card archiving.
-- Card duplication.
-- Card activity log or history.
 
 ## Data Model
 

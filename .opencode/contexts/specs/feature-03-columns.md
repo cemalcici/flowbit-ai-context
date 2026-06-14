@@ -1,5 +1,27 @@
 # Feature 03 — Columns
 
+## Status
+
+Ready
+
+## Purpose
+
+Define workflow stages, WIP visibility, and column policies.
+
+## Serves Practices
+
+Practice 1, Practice 2, Practice 4.
+
+## Dependencies
+
+Feature 02 — Board.
+
+## Non-Goals
+
+- WIP limit enforcement (blocking card movement when limit is exceeded) — visual indicator only in this version.
+- Column archiving.
+- Column-level analytics or metrics.
+
 ## Context
 
 Columns are the structural backbone of the Kanban board. Each column
@@ -25,13 +47,6 @@ and are scoped to the authenticated user via the board's `userId`.
 - Column meta panel: editable side panel for purpose, policy, and WIP
   limit.
 - Columns with cards cannot be deleted without confirmation.
-
-### Out of scope
-
-- WIP limit enforcement (blocking card movement when limit is exceeded)
-  — visual indicator only in this version.
-- Column archiving.
-- Column-level analytics or metrics.
 
 ## Data Model
 

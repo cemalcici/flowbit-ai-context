@@ -1,5 +1,29 @@
 # Feature 05 — Tags
 
+## Status
+
+Ready
+
+## Purpose
+
+Filter the board by context-specific tags.
+
+## Serves Practices
+
+Practice 1.
+
+## Dependencies
+
+Feature 04 — Cards.
+
+## Non-Goals
+
+- Tag renaming or bulk editing across cards.
+- Custom filter logic beyond AND (saved filters planned for a future version).
+- Tag colours chosen by the user.
+- Nested tags beyond two levels.
+- Tag management screen.
+
 ## Context
 
 Tags are the primary context-switching mechanism in Flowbit. Because the
@@ -31,15 +55,6 @@ and filtered at the board level.
 - Automatic cleanup: tags with zero card references are deleted from
   the database.
 - Tag chips displayed on the card face.
-
-### Out of scope
-
-- Tag renaming or bulk editing across cards.
-- Custom filter logic beyond AND (saved filters planned for a future
-  version).
-- Tag colours chosen by the user.
-- Nested tags beyond two levels.
-- Tag management screen.
 
 ## Data Model
 
