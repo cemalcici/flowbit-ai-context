@@ -145,7 +145,7 @@ flowbit/
 
 - A user may only read or mutate resources that carry their own `userId`.
   Cross-user data access is never permitted. There are no roles, sharing,
-  or collaboration features in this version.
+  or collaboration features.
 
 - This application is single-user per account. There is no concept of
   teams, organisations, or shared boards.
@@ -162,7 +162,7 @@ flowbit/
 
 3. **Every database query is scoped to the authenticated user's `userId`.**
    No query returns or mutates a record without filtering by `userId`.
-   There are no admin queries that bypass ownership in this version.
+   There are no admin queries that bypass ownership.
 
 4. **The Prisma schema is the single source of truth for the data model.**
    No raw SQL, no hand-written migration files, no runtime schema changes.

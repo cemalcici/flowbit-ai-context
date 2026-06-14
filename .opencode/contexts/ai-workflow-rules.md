@@ -4,14 +4,18 @@
 
 Build this project incrementally using a spec-driven workflow. The context
 files (`project-overview.md`, `architecture.md`, `ui-context.md`,
-`code-standards.md`) define what to build and how to build it. Feature
-specs (`feature-*.md`) define the scope and acceptance criteria of each
-individual unit. Always implement against these specs — do not infer or
-invent behaviour that is not explicitly defined in them.
+`code-standards.md`, `kanban-6-practices-for-personal-use.md`) define
+product vision, system boundaries, standards, and roadmap structure.
+Feature specs (`feature-*.md`) define the behaviour and acceptance
+criteria of one execution unit at a time. Always implement against these
+specs — do not infer or invent behaviour that is not explicitly defined
+in them.
 
-The implementation order follows `progress-tracker.md`. Do not begin a
-new feature unit until the current one passes its acceptance criteria and
-`progress-tracker.md` has been updated.
+Practice coverage may span multiple feature specs. Implementation,
+however, proceeds one active feature unit at a time, following
+`progress-tracker.md`. Do not begin a new feature unit until the
+current one passes its acceptance criteria and `progress-tracker.md` has
+been updated.
 
 ## Scoping Rules
 
@@ -19,6 +23,10 @@ new feature unit until the current one passes its acceptance criteria and
 - Prefer small, verifiable increments over large speculative changes.
 - Do not combine unrelated system boundaries in a single implementation step.
 - Every increment must be testable end to end before moving on.
+- Flowbit is delivered feature-first, but the roadmap is evaluated against
+  all six Kanban practices. A single spec may advance more than one
+  practice, and a single practice may require multiple specs across
+  multiple phases.
 
 ## When to Split Work
 
