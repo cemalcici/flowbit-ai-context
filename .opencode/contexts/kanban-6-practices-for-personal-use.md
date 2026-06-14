@@ -1,0 +1,131 @@
+# Kanban's 6 Practices for Personal Use
+
+This document defines the philosophical foundation of Flowbit. It
+describes how each of Kanban's six core practices is interpreted and
+applied in the context of a single individual managing their own life and
+work — not a team. Every feature in Flowbit exists to serve one or more
+of these practices.
+
+When implementing any feature, refer to this document to verify that the
+implementation serves the intended practice and does not contradict its
+personal-use interpretation.
+
+---
+
+## Practice 1 — Visualise the workflow
+
+**In team Kanban:** Make the team's shared work visible so everyone
+understands what is happening, where work is stuck, and what is next.
+
+**In personal use:** Externalise everything that lives in the user's head.
+No task, responsibility, or idea should be stored mentally — it belongs
+on the board. Every column is not a generic status label but a real step
+in the user's personal workflow, defined by the user in their own words.
+Creating a column is not a technical action; it is the user answering the
+question: "What does this stage of work mean to me?"
+
+**In Flowbit — this version:** Fully covered. Board, column, and card
+management is the direct implementation of this practice. The board
+setup process — naming columns, writing purpose descriptions, defining
+card types — is deliberately designed as an act of self-definition, not
+just configuration.
+
+---
+
+## Practice 2 — Limit work in progress (WIP)
+
+**In team Kanban:** Restrict the number of items in progress at once to
+expose bottlenecks and maintain team focus.
+
+**In personal use:** Context-switching is the primary enemy of individual
+flow. A WIP limit is not a rule imposed from outside — it is a personal
+commitment the user makes to themselves. When a user sets a WIP limit on
+a column, they are documenting how much parallel work they believe they
+can handle without losing focus. The limit is written alongside the
+reason for it in the column's meta information.
+
+**In Flowbit — this version:** The WIP counter (current / limit) is
+displayed visually on each column header with three states: within limit,
+at limit, over limit. The visual indicator is present but enforcement is
+not automatic — the user decides whether to honour the limit. Automatic
+enforcement is planned for a future version.
+
+---
+
+## Practice 3 — Manage flow
+
+**In team Kanban:** Measure and optimise how work moves through the
+system. Track cycle time and lead time. Identify and remove blockers.
+
+**In personal use:** "Where do I slow down?" is the central question.
+Flow management for an individual means understanding which kinds of work
+get stuck, how long tasks actually take versus how long they were expected
+to take, and what patterns emerge over time. This practice transforms
+anecdotal self-knowledge into observable data.
+
+**In Flowbit — this version:** Card timestamps (when a card enters and
+leaves each column) are recorded to support future flow analysis. No
+analytics screen exists in this version. Cycle time and lead time
+visualisation are planned for a future version.
+
+---
+
+## Practice 4 — Make process policies explicit
+
+**In team Kanban:** Write down the rules everyone follows. When is a
+task done? What must be true before a card moves to the next column?
+Shared, visible policies eliminate ambiguity.
+
+**In personal use:** This practice is about the user clarifying their own
+standards — to themselves. What does "done" mean for this type of task?
+What must be true before I start something? Writing these answers down
+forces precision and prevents the gradual lowering of personal standards
+that happens when rules live only in one's head.
+
+**In Flowbit — this version:** Fully covered. Three layers of explicit
+policy exist: (1) each column has a user-authored transition policy
+defining what must be true before a card enters it; (2) each card has a
+Definition of Done checklist that the user writes before starting work;
+(3) card types (Expedite, Fixed-date, Standard, Intangible) are defined
+by the user in their own words in the board's meta information. These
+three layers together are Flowbit's primary implementation of this
+practice.
+
+---
+
+## Practice 5 — Implement feedback loops
+
+**In team Kanban:** Run regular retrospectives and review meetings.
+Use metrics to inspect the system and adapt it. Feedback is structured
+and recurring, not ad hoc.
+
+**In personal use:** This practice is the user's regular confrontation
+with their own data. A weekly review — what was completed, what got
+stuck, what sat in the Blocked column — is the feedback loop. The goal
+is not to produce a report but to ask: "Is this system working for me,
+and what would make it better?"
+
+**In Flowbit — this version:** Not present. A weekly review screen with
+a structured retrospective template is planned for a future version.
+
+---
+
+## Practice 6 — Improve collaboratively, evolve experimentally
+
+**In team Kanban:** The team collectively evolves the system over time,
+using shared observation and agreement to make changes.
+
+**In personal use:** "Collaboratively" becomes a dialogue between the
+user's present self and their past self. The user looks at how their
+board has evolved, what policies they have changed, and what the data
+reveals about their working patterns. The system is never a fixed
+template — it is a living structure that matures as the user's
+self-knowledge deepens. Every update to a column policy, every revised
+card type definition, and every adjusted WIP limit is an act of
+collaborative improvement with one's past self.
+
+**In Flowbit — this version:** Partially covered. The board meta
+information, column purpose descriptions, and policy fields are the
+foundation of this practice — they create the conditions for the user to
+revisit and refine their system over time. A dedicated self-evaluation
+dashboard and historical comparison view are planned for a future version.
