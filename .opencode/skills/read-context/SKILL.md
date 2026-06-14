@@ -20,13 +20,13 @@ any open questions that must be resolved before work continues.
 
 Read the following files in this exact order:
 
-1. `.opencode/context/project-overview.md`
-2. `.opencode/context/architecture.md`
-3. `.opencode/context/ui-context.md`
-4. `.opencode/context/code-standards.md`
-5. `.opencode/context/ai-workflow-rules.md`
-6. `.opencode/context/kanban-6-practices-for-personal.md`
-7. `.opencode/context/progress-tracker.md`
+1. `.opencode/contexts/project-overview.md`
+2. `.opencode/contexts/architecture.md`
+3. `.opencode/contexts/ui-context.md`
+4. `.opencode/contexts/code-standards.md`
+5. `.opencode/contexts/ai-workflow-rules.md`
+6. `.opencode/contexts/kanban-6-practices-for-personal-use.md`
+7. `.opencode/contexts/progress-tracker.md`
 
 ## Output
 

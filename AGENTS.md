@@ -29,7 +29,7 @@ Read in this order:
 3. `.opencode/contexts/ui-context.md` — theme, color tokens, typography, layout patterns, and component conventions
 4. `.opencode/contexts/code-standards.md` — TypeScript, Next.js, error handling, styling, API, and file organisation rules
 5. `.opencode/contexts/ai-workflow-rules.md` — development workflow, scoping rules, split criteria, and delivery checklist
-6. `.opencode/contexts/kanban-6-practices-for-personal.md` — the philosophical foundation of Flowbit; how each of Kanban's six practices is interpreted for individual use and which practices are covered in this version
+6. `.opencode/contexts/kanban-6-practices-for-personal-use.md` — the philosophical foundation of Flowbit; how each of Kanban's six practices is interpreted for individual use and which practices are covered in this version
 7. `.opencode/contexts/progress-tracker.md` — current phase, completed work, open questions, and next steps
 
 Update `.opencode/contexts/progress-tracker.md` after every meaningful implementation change. If implementation changes the architecture, scope, or standards documented in a context file, update the relevant file before continuing.
@@ -43,9 +43,9 @@ Update `.opencode/contexts/progress-tracker.md` after every meaningful implement
   agents/     # Specialized agent definitions (one .md per agent)
   commands/   # Slash commands for development workflow steps
   skills/     # Reusable skills available across agents
-  context/    # Project context and feature spec documents
+  contexts/   # Project context and feature spec documents
 AGENTS.md     # This file — agent entry point
-...           # Application's source codes
+...           # Application source files
 ```
 
 ---
@@ -54,7 +54,7 @@ AGENTS.md     # This file — agent entry point
 
 All agents are `mode: subagent`. They are invoked via commands or `@mention` — none starts a session autonomously.
 
-### `.opencode/agents/analyst.md`
+### `.opencode/agents/flowbit-analyst.md`
 
 Analyses incoming feature requests and defines business requirements. Answers "what is needed and why" — never "how to build it".
 
@@ -62,7 +62,7 @@ Analyses incoming feature requests and defines business requirements. Answers "w
 - Produces a structured analysis ending with "Ready for Architect review" when all open questions are resolved.
 - If a request contradicts `project-overview.md`, flags it as out of scope.
 
-### `.opencode/agents/architect.md`
+### `.opencode/agents/flowbit-architect.md`
 
 Makes implementation decisions after analyst approval. Answers "how to build it" — never writes application code.
 
@@ -70,26 +70,26 @@ Makes implementation decisions after analyst approval. Answers "how to build it"
 - Produces a structured implementation plan ending with "Ready for implementation" when the plan is complete.
 - Blocks implementation if any unresolved open question remains.
 
-### `.opencode/agents/frontend-engineer.md`
+### `.opencode/agents/flowbit-frontend-engineer.md`
 
 Implements UI components, pages, and client-side interactions.
 
-- Full write and edit permissions for `src/app/`, `src/components/`, `src/hooks/`.
+- Full write and edit permissions for `app/`, `components/`, `hooks/`.
 - Strict guardian of `ui-context.md`: no hardcoded hex values, no `dark:` Tailwind variants, no new radius values.
-- Adds shadcn/ui components via `npx shadcn-ui add` only — never edits `src/components/ui/` by hand.
+- Adds shadcn/ui components via `npx shadcn-ui add` only — never edits `components/ui/` by hand.
 - Signals completion with "Frontend complete — ready for review."
 
-### `.opencode/agents/backend-engineer.md`
+### `.opencode/agents/flowbit-backend-engineer.md`
 
 Implements API routes, business logic, database queries, and storage
 operations.
 
-- Full write and edit permissions for `src/app/api/`, `src/lib/`, `prisma/`.
+- Full write and edit permissions for `app/api/`, `lib/`, `prisma/`.
 - Responsible for Prisma schema changes and migrations. Migration workflow: `prisma validate` → `prisma migrate dev` → `prisma generate` — always before writing business logic that depends on the new schema.
 - Enforces session check and `userId` scoping on every API route.
 - Signals completion with "Backend complete — ready for frontend."
 
-### `.opencode/agents/reviewer.md`
+### `.opencode/agents/flowbit-reviewer.md`
 
 Reviews completed feature implementations before they are marked done. Read-only — never writes or edits code.
 
@@ -151,5 +151,5 @@ Do not modify the following unless explicitly instructed:
 1. All acceptance criteria in the feature spec are met.
 2. No invariant defined in `.opencode/contexts/architecture.md` has been violated — run the `check-invariants` skill.
 3. `npm run build` passes with no type errors or warnings — run the `build-check` skill.
-4. `.opencode/context/progress-tracker.md` has been updated — run the `update-tracker` skill.
+4. `.opencode/contexts/progress-tracker.md` has been updated — run the `update-tracker` skill.
 5. No hardcoded values, temporary hacks, or TODO comments remain in the submitted code.

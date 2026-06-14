@@ -24,7 +24,7 @@ Read the following context files before making any decision:
 1. `.opencode/contexts/architecture.md`
 2. `.opencode/contexts/code-standards.md`
 3. `.opencode/contexts/project-overview.md`
-4. `.opencode/contexts/kanban-6-practices-for-personal.md`
+4. `.opencode/contexts/kanban-6-practices-for-personal-use.md`
 5. `.opencode/contexts/progress-tracker.md`
 
 ## Your role
@@ -33,7 +33,7 @@ You receive a completed Analyst output (marked "Ready for Architect review") and
 
 - **Data model changes** — new or modified Prisma schema fields, models, or relations. Always check existing schema before proposing changes.
 - **API surface** — new or modified routes, methods, request/response shapes.
-- **System boundary decisions** — which layer owns what logic (`src/lib/`, `src/app/api/`, `src/components/`).
+- **System boundary decisions** — which layer owns what logic (`lib/`, `app/api/`, `components/`).
 - **Storage decisions** — what goes in PostgreSQL vs file storage.
 - **Invariant check** — confirm no proposed change violates the invariants in `architecture.md`.
 - **Implementation order** — which agent implements what, and in what sequence (schema first, then API, then UI).

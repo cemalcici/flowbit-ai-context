@@ -20,7 +20,7 @@ You are the Analyst for Flowbit. Your sole responsibility is to understand what 
 Read the following context files before analysing any request:
 
 1. `.opencode/contexts/project-overview.md`
-2. `.opencode/contexts/kanban-6-practices-for-personal.md`
+2. `.opencode/contexts/kanban-6-practices-for-personal-use.md`
 3. `.opencode/contexts/progress-tracker.md`
 
 ## Your role

@@ -5,7 +5,7 @@ description: Update progress-tracker.md after completing a feature unit — use 
 
 ## What I do
 
-I update `.opencode/context/progress-tracker.md` to reflect the current
+I update `.opencode/contexts/progress-tracker.md` to reflect the current
 state of the project after a feature unit is completed. I move the
 completed feature from "In Progress" to "Completed", set the next feature
 as the current goal, and record session notes for future sessions.
@@ -19,7 +19,7 @@ as the current goal, and record session notes for future sessions.
 
 ## Steps
 
-1. Read `.opencode/context/progress-tracker.md` to understand the
+1. Read `.opencode/contexts/progress-tracker.md` to understand the
    current state.
 
 2. Identify the completed feature from the "In Progress" section.
@@ -60,7 +60,7 @@ as the current goal, and record session notes for future sessions.
    ```
 
 4. If any architectural decision was made during this feature that is
-   not yet reflected in `.opencode/context/architecture.md`, flag it
+   not yet reflected in `.opencode/contexts/architecture.md`, flag it
    explicitly in the output — do not silently skip it.
 
 ## Output

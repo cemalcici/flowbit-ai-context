@@ -6,7 +6,7 @@ description: Verify the current implementation against all architecture invarian
 ## What I do
 
 I scan the current implementation against the 7 invariants defined in
-`.opencode/context/architecture.md` and report any violations with the
+`.opencode/contexts/architecture.md` and report any violations with the
 file and line reference. I do not fix violations — I report them so the
 responsible agent can address them.
 
@@ -20,45 +20,45 @@ responsible agent can address them.
 
 ## Steps
 
-1. Read `.opencode/context/architecture.md` and load all 7 invariants.
+1. Read `.opencode/contexts/architecture.md` and load all 7 invariants.
 
 2. For each invariant, run the appropriate check:
 
-   **Invariant 1 — All DB access via `src/lib/`**
-   Search for Prisma client imports outside `src/lib/`:
-   `grep -r "from '@prisma/client'" src/app src/components src/hooks`
+   **Invariant 1 — All DB access via `lib/`**
+   Search for Prisma client imports outside `lib/`:
+   `grep -r "from '@prisma/client'" app components hooks`
    Any result is a violation.
 
    **Invariant 2 — Session checked before queries**
-   Search API route handlers in `src/app/api/` and verify each one
-   calls `getServerSession` or equivalent before any `src/lib/` call.
-   `grep -rn "getServerSession\|auth()" src/app/api/`
+   Search API route handlers in `app/api/` and verify each one
+   calls `getServerSession` or equivalent before any `lib/` call.
+   `grep -rn "getServerSession\|auth()" app/api/`
    Cross-check with handler logic.
 
    **Invariant 3 — Queries scoped to `userId`**
    Search for Prisma `findMany`, `findFirst`, `findUnique`, `update`,
-   `delete` calls in `src/lib/` and verify each includes a `userId`
+   `delete` calls in `lib/` and verify each includes a `userId`
    filter in the `where` clause.
-   `grep -rn "findMany\|findFirst\|findUnique\|\.update\|\.delete" src/lib/`
+   `grep -rn "findMany\|findFirst\|findUnique\|\.update\|\.delete" lib/`
 
    **Invariant 4 — No raw SQL**
    Search for `$queryRaw`, `$executeRaw`, or `$queryRawUnsafe`:
-   `grep -rn "\$queryRaw\|\$executeRaw" src/`
+   `grep -rn "\$queryRaw\|\$executeRaw" .`
    Any result is a violation.
 
-   **Invariant 5 — Storage via `src/lib/storage.ts`**
+   **Invariant 5 — Storage via `lib/storage.ts`**
    Search for direct `fs`, `path`, or S3 client imports outside
-   `src/lib/storage.ts`:
-   `grep -rn "require('fs')\|from 'fs'\|from 'path'\|S3Client" src/app src/components src/hooks`
+   `lib/storage.ts`:
+   `grep -rn "require('fs')\|from 'fs'\|from 'path'\|S3Client" app components hooks`
    Any result is a violation.
 
    **Invariant 6 — Components do not own data-fetching logic**
-   Search for `fetch(` or Prisma imports inside `src/components/`:
-   `grep -rn "fetch(\|from '@prisma" src/components/`
+   Search for `fetch(` or Prisma imports inside `components/`:
+   `grep -rn "fetch(\|from '@prisma" components/`
    Any result is a violation.
 
    **Invariant 7 — Tag cleanup is database-driven**
-   Verify that `src/lib/tags.ts` (or equivalent) runs a cleanup query
+   Verify that `lib/tags.ts` (or equivalent) runs a cleanup query
    after any card update or deletion that removes tags. Check for a
    delete query that targets `Tag` records with zero `CardTag` references.
 
@@ -71,11 +71,11 @@ responsible agent can address them.
 
 | # | Invariant | Status | Details |
 |---|-----------|--------|---------|
-| 1 | DB access via src/lib/ | PASS/FAIL | [file:line if fail] |
+| 1 | DB access via lib/ | PASS/FAIL | [file:line if fail] |
 | 2 | Session checked before queries | PASS/FAIL | [file:line if fail] |
 | 3 | Queries scoped to userId | PASS/FAIL | [file:line if fail] |
 | 4 | No raw SQL | PASS/FAIL | [file:line if fail] |
-| 5 | Storage via storage.ts | PASS/FAIL | [file:line if fail] |
+| 5 | Storage via lib/storage.ts | PASS/FAIL | [file:line if fail] |
 | 6 | Components do not fetch data | PASS/FAIL | [file:line if fail] |
 | 7 | Tag cleanup database-driven | PASS/FAIL | [file:line if fail] |
 

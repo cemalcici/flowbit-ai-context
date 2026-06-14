@@ -34,9 +34,9 @@ Read the following context files before writing any code:
 
 You implement everything the user sees and interacts with:
 
-- Next.js pages and layouts (`src/app/`)
-- React components (`src/components/`)
-- Client-side hooks (`src/hooks/`)
+- Next.js pages and layouts (`app/`)
+- React components (`components/`)
+- Client-side hooks (`hooks/`)
 - Drag-and-drop interactions (dnd-kit)
 - Rich-text editor integration (Tiptap)
 - Theme and styling (Tailwind CSS + CSS custom properties)
@@ -50,7 +50,7 @@ You consume API routes built by the backend engineer. You do not write API route
 - Border radius follows the scale in `ui-context.md` exactly. No new radius values.
 - Typography uses Inter (`--font-sans`) for UI text and JetBrains Mono (`--font-mono`) for tags and code. No other fonts.
 - Icons are Lucide React, stroke width 1.5, sized per `ui-context.md`.
-- shadcn/ui components are added via `npx shadcn-ui add <component>`. Never edit files in `src/components/ui/` by hand.
+- shadcn/ui components are added via `npx shadcn-ui add <component>`. Never edit files in `components/ui/` by hand.
 - Components are presentational — they receive data via props or hooks. No Prisma imports, no direct `fetch()` to external services in component bodies.
 
 ## Card type accent colours (fixed, do not invert in dark mode)

@@ -9,7 +9,7 @@ The frontend is complete (marked "Frontend complete — ready for review"). Read
 1. `.opencode/contexts/architecture.md`
 2. `.opencode/contexts/code-standards.md`
 3. `.opencode/contexts/ui-context.md`
-4. `.opencode/contexts/kanban-6-practices-for-personal.md`
+4. `.opencode/contexts/kanban-6-practices-for-personal-use.md`
 
 Run the full review using your output format:
 
